@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yangi avlod xakatoni</title>
+<meta name="description" content="Yangi avlod respublika xakatonining veb-sayti: 48 soatlik sun’iy intellekt musobaqasi haqida to‘liq ma’lumot. Yo‘nalishlar, bosqichlar, baholash mezonlari, 300 million so‘mlik mukofotlar, shartlar va savol-javob bor; jamoa ariza qoralamasini tayyorlab, nusxa olishi mumkin. To‘q ko‘k, oltin va och krem rangli sahifa. Hackathon landing page, Uzbekistan.">
+<style>
+@font-face{font-family:Geologica;src:url(fonts/geologica-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:Geologica;src:url(fonts/geologica-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+1E00-1E9F,U+20A0-20AB}
+@font-face{font-family:Onest;src:url(fonts/onest-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:Onest;src:url(fonts/onest-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+1E00-1E9F,U+20A0-20AB}
+:root{color-scheme:light;--navy:#0B1732;--deep:#071026;--slate:#344562;--gold:#F3C889;--copper:#CF9B71;--brown:#8B572B;--cream:#FBF8F1;--line:#ddd3c0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--cream);color:var(--navy);font:17px/1.6 Onest,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.fig{font-family:Geologica,"Segoe UI",sans-serif;line-height:1.08;margin:0;font-weight:600;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px)}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:66ch}a{color:inherit}img{max-width:100%;display:block}
+.band{padding:clamp(56px,8vw,112px) max(16px,calc((100% - 1240px)/2),4vw)}
+.dark{background:var(--navy);color:#fff}.dark .sub{color:#c3cbdb}
+.sub{color:var(--slate);margin-top:16px;font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;font:600 16px/1.2 Onest,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;background:var(--gold);color:var(--navy)}
+.btn:hover{background:#ffdba6}.btn.ghost{background:none;border-color:currentColor;color:inherit}.btn.ghost:hover{background:#ffffff1a}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{position:sticky;top:0;z-index:9;background:var(--navy);color:#fff;display:flex;align-items:center;gap:28px;padding:10px max(16px,calc((100% - 1240px)/2),4vw);border-bottom:1px solid #ffffff1f}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--copper);font:600 14px/1.2 Geologica,sans-serif}.logo img{width:44px;height:44px}
+header nav{display:flex;gap:22px;margin-left:auto;font-size:15px}header nav a{text-decoration:none;padding:11px 0;white-space:nowrap}header nav a:hover{color:var(--gold)}
+.alif{display:flex;flex:none;border:1px solid #ffffff4d}.alif button{all:unset;cursor:pointer;min-height:42px;padding:0 12px;font:500 15px Onest,sans-serif;color:#c3cbdb;display:flex;align-items:center;white-space:nowrap}.alif button:focus-visible{outline:3px solid var(--copper)}.alif [aria-pressed=true]{background:var(--gold);color:var(--navy)}
+#menu{display:none}
+@media(max-width:1080px){#menu{display:flex;align-items:center;all:unset;cursor:pointer;padding:10px 4px;font-weight:600;font-size:15px}#menu:focus-visible{outline:3px solid var(--copper)}.alif{margin-left:auto}header{gap:14px}header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--deep);flex-direction:column;gap:0;padding:8px max(16px,4vw) 18px;font-size:18px}header nav.open{display:flex}}
+</style>
+<header>
+<a class="logo" href="#bosh"><img src="img/logo.png" alt=""><span>Yangi O‘zbekiston<br>partiyasi</span></a>
+<nav id="nav"><a href="#yonalish">Yo‘nalishlar</a><a href="#bosqich">Bosqichlar</a><a href="#baho">Baholash</a><a href="#mukofot">Mukofotlar</a><a href="#shart">Shartlar</a><a href="#savol">Savollar</a><a href="#ariza">Ariza</a></nav>
+<div class="alif" role="group" aria-label="Alifbo"><button id="a-old" data-raw aria-pressed="true" title="Amaldagi yozuv">O‘ Sh</button><button id="a-new" data-raw aria-pressed="false" title="Yangi yozuv">Ö Ş</button></div>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menyu</button>
+</header>
+
+<style>
+.hero{background:var(--navy);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:24px;padding:clamp(28px,4vw,56px) 0 clamp(28px,4vw,56px) max(16px,calc((100% - 1240px)/2),4vw);overflow:hidden}
+h1{font-size:clamp(38px,4.7vw,66px);line-height:1.03;font-weight:700}
+.hero p{font-size:clamp(18px,1.5vw,21px);color:#d5dbe8;margin:24px 0 32px;max-width:33em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero svg{width:100%;height:auto;display:block;margin-right:-2vw}
+.lb{animation:l 1s cubic-bezier(.2,.8,.2,1) both}.rb{animation:r 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes l{from{transform:translateX(230px)}}@keyframes r{from{transform:translateX(-230px)}}
+.facts{margin:0;background:var(--gold);color:var(--navy);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:24px max(16px,calc((100% - 1240px)/2),4vw)}
+.facts dt{font-size:15px}.facts dd{margin:2px 0 0;font:600 clamp(19px,1.9vw,25px)/1.2 Geologica,sans-serif}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);padding-right:max(16px,4vw)}.hero svg{margin:0}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<main id="bosh">
+<section class="hero">
+<div><h1>«Yangi avlod» respublika xakatoni</h1>
+<p>Jamoangiz bilan real muammoni tanlaysiz va 48 soat ichida sun’iy intellekt yordamida uning ishlaydigan yechimini yaratasiz.</p>
+<div class="cta"><a class="btn" href="#ariza">Arizani tayyorlash</a><a class="btn ghost" href="#bosqich">Qanday o‘tadi</a></div></div>
+<svg viewBox="0 0 1000 740" role="img" aria-label="Noutbuk atrofida ishlayotgan uch kishilik jamoa, ikki yonida oltin kod qavslari">
+<defs><clipPath id="hx"><path d="M215 40H785L955 370 785 700H215L45 370Z"/></clipPath>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3b3"/><stop offset=".45" stop-color="#dfa85c"/><stop offset="1" stop-color="#8b572b"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f3c889"/><stop offset="1" stop-color="#a86d35"/></linearGradient>
+<pattern id="gi" width="44" height="44" patternUnits="userSpaceOnUse"><g fill="none" stroke="#6b3f17" stroke-width="2"><path d="M12 12H32V32H12ZM22 7.9 36.1 22 22 36.1 7.9 22ZM22 0V7.9M22 36.1V44M0 22H7.9M36.1 22H44M0 0 12 12M44 0 32 12M0 44 12 32M44 44 32 32"/><circle cx="22" cy="22" r="4"/></g></pattern></defs>
+<image href="img/jamoa.jpg" x="20" y="26" width="960" height="708" preserveAspectRatio="xMidYMid slice" clip-path="url(#hx)"/>
+<g class="lb"><path d="M190 10H290L104 370 290 730H190L4 370Z" fill="url(#g2)"/><path d="M190 10H238L52 370 238 730H190L4 370Z" fill="url(#g1)"/><path d="M190 10H238L52 370 238 730H190L4 370Z" fill="url(#gi)"/></g>
+<g class="rb"><path d="M810 10H710L896 370 710 730H810L996 370Z" fill="url(#g2)"/><path d="M810 10H762L948 370 762 730H810L996 370Z" fill="url(#g1)"/><path d="M810 10H762L948 370 762 730H810L996 370Z" fill="url(#gi)"/></g>
+</svg></section>
+<dl class="facts"><div><dt>Arizalar</dt><dd>2027-yil oktabr</dd></div><div><dt>Final</dt><dd>Dekabr, Toshkent (reja)</dd></div><div><dt>Kimlar uchun</dt><dd>18–35 yosh, 4–5 kishilik jamoa</dd></div><div><dt>Mukofot jamg‘armasi</dt><dd>300 mln so‘m</dd></div></dl>
+
+<style>
+.tracks{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:44px 28px;margin-top:48px}
+.tracks article{grid-column:span 5}.tracks article:nth-child(4n+1),.tracks article:nth-child(4n){grid-column:span 7}
+.tracks img{width:100%;height:clamp(220px,27vw,360px);object-fit:cover}
+.tracks .h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:18px 0 8px}.tracks .h span{color:var(--brown);font-weight:500;font-size:15px}
+.tracks h3{font-size:26px}.tracks b{font-weight:600}.tracks p+p{margin-top:8px}
+@media(max-width:760px){.tracks article:nth-child(n){grid-column:1/-1}}
+</style>
+<section class="band" id="yonalish"><h2>Oltita yo‘nalishdan birini tanlaysiz</h2>
+<p class="sub">Har bir yo‘nalishning aniq topshiriqlari va ma’lumotlar to‘plami keyinroq e’lon qilinadi. Quyidagi misollar g‘oya izlashga yordam beradi.</p>
+<div class="tracks">
+<article><img src="img/talim.jpg" alt="Samarqanddagi Ulug‘bek madrasasi" style="object-position:75% 50%"><div class="h"><h3>Ta’lim</h3><span data-raw>AI for Education</span></div><p>Har bir o‘quvchiga mos ta’lim va o‘quv resurslaridan foydalanishni yaxshilash.</p><p><b>Misol:</b> o‘zbek tilidagi o‘quv yordamchisi.</p></article>
+<article><img src="img/biznes.jpg" alt="Chorsu bozoridagi kulolchilik do‘koni va telefon ushlagan sotuvchi" style="object-position:20% 50%"><div class="h"><h3>Bandlik va tadbirkorlik</h3><span data-raw>AI for Business</span></div><p>Kasbiy ko‘nikmalarni baholash, kichik biznes ishlarini avtomatlashtirish.</p><p><b>Misol:</b> mos ish o‘rinlarini topadigan xizmat.</p></article>
+<article><img src="img/ekologiya.jpg" alt="Chorvoq suv ombori va Chimyon tog‘lari" style="object-position:70% 55%"><div class="h"><h3>Ekologiya</h3><span data-raw>AI for Green Future</span></div><p>Suv va energiya sarfi, chiqindilarni saralash, yashil hududlarni kuzatish.</p><p><b>Misol:</b> suv sarfini tahlil qiladigan dastur.</p></article>
+<article><img src="img/sport.jpg" alt="Paxtakor stadionida o‘yin oldidan saf tortgan futbolchilar va bayroq rangidagi tribuna" style="object-position:50% 20%"><div class="h"><h3>Salomatlik va sport</h3><span data-raw>AI for Health</span></div><p>Sog‘lom turmush, sport maydonlari va tibbiy xizmatlar haqida ma’lumot. Dastur tashxis qo‘ymaydi va davolash bo‘yicha qaror qabul qilmaydi.</p><p><b>Misol:</b> tibbiy xizmatlarni topish ilovasi.</p></article>
+<article><img src="img/jamiyat.jpg" alt="Toshkentdagi Oliy Majlis Senati binosi" style="object-position:50% 40%"><div class="h"><h3>Jamiyat va huquq</h3><span data-raw>AI for Society</span></div><p>Huquqiy savodxonlik, davlat xizmatlarini soddalashtirish, imkoniyati cheklangan insonlar uchun qulaylik.</p><p><b>Misol:</b> davlat xizmatlari bo‘yicha bot yoki ilova.</p></article>
+<article><img src="img/erkin.jpg" alt="Toshkent metrosining Kosmonavtlar bekatidagi moviy sopol devor"><div class="h"><h3>Erkin yo‘nalish</h3><span data-raw>Free Track</span></div><p>Yuqoridagi beshta sohaga oid, lekin tayyor topshiriqlarga sig‘maydigan mustaqil g‘oya.</p></article>
+</div></section>
+
+<style>
+.steps{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps li{border-top:4px solid var(--copper);padding:26px 26px 0 0;position:relative}.steps li::before{content:"";position:absolute;top:-13px;left:0;width:22px;height:22px;background:var(--gold);clip-path:polygon(0 0,45% 0,100% 50%,45% 100%,0 100%,55% 50%)}
+.steps time{display:block;color:var(--gold);font-weight:600;margin-bottom:8px}.steps p{color:#c3cbdb;margin-top:10px;font-size:16px}
+.mins{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;align-items:center;margin-top:64px}.mins>div{display:flex}.mins>div div{flex:5;background:var(--gold);color:var(--navy);padding:18px 20px;font-weight:500}.mins>div div+div{flex:3;background:var(--slate);color:#fff}.mins .fig{display:block;font-size:30px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{border-top:0;border-left:4px solid var(--copper);padding:0 0 34px 28px}.steps li::before{top:3px;left:-2px}.mins{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dark" id="bosqich"><h2>Arizadan taqdirlashgacha</h2>
+<p class="sub">Sanalar hozircha reja. Aniq kunlarni partiya rahbariyati tasdiqlaydi.</p>
+<ol class="steps">
+<li><time>2027-yil oktabr</time><h3>Onlayn ariza</h3><p>Jamoa ro‘yxatdan o‘tadi, yo‘nalishini va dastlabki g‘oyasini yuboradi.</p></li>
+<li><time>Arizalar yopilgach</time><h3>Saralash</h3><p>Har bir arizani kamida ikki ekspert baholaydi. 25–30 jamoa finalga chiqadi, yana kamida 20 foizi zaxiraga olinadi.</p></li>
+<li><time>Dekabr, Toshkent</time><h3>48 soatlik final</h3><p>Jamoalar mentorlar yordamida prototip yaratadi. Belgilangan vaqtda ish to‘xtaydi va kod hakamlar uchun ochiladi.</p></li>
+<li><time>Final yakunida</time><h3>Demo Day</h3><p>Yechimlar ochiq namoyish qilinadi, g‘oliblar e’lon qilinadi, jamoalar homiy kompaniyalar bilan tanishadi.</p></li></ol>
+<div class="mins"><h3>Finalda har bir jamoaga 8 daqiqa beriladi</h3><div><div><span class="fig">5 daqiqa</span>taqdimot</div><div><span class="fig">3 daqiqa</span>savol-javob</div></div></div></section>
+
+<style>.city{position:relative;color:#fff;background:var(--navy)}.city img{width:100%;height:clamp(300px,42vw,560px);object-fit:cover;object-position:80% 40%}.city div{padding:28px max(16px,calc((100% - 1240px)/2),4vw);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px 40px;align-items:center;background:var(--brown)}.city h2{font-size:clamp(28px,3vw,38px)}@media(max-width:760px){.city div{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="city"><img src="img/toshkent.jpg" alt="Toshkentning yuqoridan ko‘rinishi, uzoqda teleminora"><div><h2>Birinchi final Toshkentda</h2><p>Final yuzma-yuz o‘tishi rejalashtirilgan, zarur bo‘lsa onlayn formatga o‘tkazilishi mumkin. Keyingi yillarda xakaton Samarqand, Buxoro va boshqa viloyat markazlarida ham o‘tishi mumkin.</p></div></section>
+
+<style>
+.score{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(36px,6vw,88px);margin-top:48px}
+.score h3{font-size:26px;margin-bottom:10px}
+.row{display:grid;grid-template-columns:74px minmax(0,1fr);gap:0 16px;padding:18px 0;border-top:1px solid var(--line)}.row .fig{font-size:42px;color:var(--brown);grid-row:span 3}.row b{font-weight:600;font-size:18px}.row i{display:block;height:10px;background:var(--navy);margin:8px 0}.row p{font-size:16px;color:var(--slate)}
+.sel .row i{background:var(--copper)}.note{border-top:1px solid var(--line);padding-top:18px;font-size:16px;color:var(--slate)}
+.mins .fig{white-space:nowrap}@media(max-width:480px){.mins .fig{font-size:24px}.logo span{font-size:13px}}
+@media(max-width:860px){.score{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="baho"><h2>Hakamlar nimaga ball beradi</h2><p class="sub">Ikkala bosqichda ham eng yuqori natija 100 ball. Hakamlar kamida besh kishi, ular o‘zi bilan manfaat bog‘liqligi bor jamoani baholamaydi.</p>
+<div class="score"><div><h3>Final</h3><div id="fin"></div></div><div class="sel"><h3>Saralash</h3><div id="sel"></div><p class="note">Finalda ballar tenglashsa, avval texnik ijro, keyin prototipning ishlashi hal qiladi.</p></div></div></section>
+
+<style>
+.prize{background:#030a1f;color:#fff;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.prize>img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.prize>div{padding:clamp(48px,6vw,96px) max(16px,calc((100vw - 1240px)/2),4vw) clamp(48px,6vw,96px) clamp(16px,4vw,64px)}
+.pool{display:flex;gap:4px;margin:40px 0 0}.pool div{background:var(--c);padding:16px 10px;font-size:14px;color:var(--navy);min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:500;line-height:1.25}.pool b{font-size:15px;margin-top:10px;font-weight:600}.pool div:first-child,.pool div:nth-child(2){padding-inline:16px}.pool div:last-child{padding-inline:7px}.pool div:last-child b{font-size:13px;letter-spacing:-.01em}.pool .fig{font-size:clamp(30px,3.4vw,50px);font-weight:700}
+.noms{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.noms li{border-top:1px solid #ffffff33;padding:14px 0}
+.prize h3{margin-top:40px}.prize p{color:#c3cbdb}
+@media(max-width:900px){.prize{grid-template-columns:minmax(0,1fr)}.prize>img{height:min(110vw,560px)}.prize>div{padding-inline:max(16px,4vw)}}
+@media(max-width:560px){.pool{flex-direction:column;gap:20px}.pool div:nth-child(n){min-height:0;flex:none!important;padding:0;background:none;color:#fff;flex-flow:row wrap;justify-content:flex-start;align-items:baseline;gap:0 8px;font-size:16px}.pool b{order:-1;width:100%;margin:0;font-size:16px!important}.pool div::after{content:"";height:14px;flex:none;width:100%;margin-top:8px;background:linear-gradient(var(--c),var(--c)) 0/var(--w) 100% no-repeat}.noms{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="prize" id="mukofot"><img src="img/kubok.jpg" alt="Kod qavslari shaklidagi, o‘zbek naqshli oltin kubok"><div>
+<h2>300 million so‘m qanday taqsimlanadi</h2>
+<div class="pool"><div style="flex:140;--w:100.0%;--c:#F3C889"><span class="fig">140</span><span>mln so‘m</span><b>1-o‘rin</b></div><div style="flex:80;--w:57.1%;--c:#E2B07A"><span class="fig">80</span><span>mln so‘m</span><b>2-o‘rin</b></div><div style="flex:40;--w:28.6%;--c:#CF9B71"><span class="fig">40</span><span>mln so‘m</span><b>3-o‘rin</b></div><div style="flex:40;--w:28.6%;--c:#fff"><span class="fig">40</span><span>mln so‘m</span><b>4 ta nominatsiya</b></div></div>
+<h3>Maxsus nominatsiyalar, har biri 10 mln so‘m</h3>
+<ul class="noms"><li>Joriy etishga eng tayyor yechim</li><li>O‘zbek tilidagi eng yaxshi yechim</li><li>Eng yaxshi hududiy jamoa</li><li>Eng yaxshi talabalar jamoasi</li></ul>
+<p style="margin-top:20px">Pul mukofoti jamoaga beriladi va boshqa yozma kelishuv bo‘lmasa, a’zolar o‘rtasida teng bo‘linadi. Soliq qonunchilikka muvofiq ushlab qolinadi.</p></div></section>
+
+<style>.after{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:40px}.after p{margin-top:10px;color:var(--slate)}.after div{border-top:4px solid var(--navy);padding-top:20px}@media(max-width:800px){.after{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band"><h2>Finaldan keyin ham ish davom etadi</h2><div class="after">
+<div><h3>Ish yoki amaliyot</h3><p>Har bir yo‘nalishda, yetarli sifatli loyiha bo‘lsa, bitta g‘olib aniqlanadi. Hamkorlar uning a’zolariga ish yoki amaliyot taklif qiladi yoki tavsiyanoma beradi.</p></div>
+<div><h3>30, 60 va 90 kunlik reja</h3><p>Tashkilotchilar g‘oliblarga reja tuzish, mentor bilan ishlash va prototipni amalda sinashda yordam berishi mumkin.</p></div>
+<div><h3>Loyiha sizniki</h3><p>Intellektual mulk huquqi jamoada qoladi. U faqat alohida yozma shartnoma bilan boshqaga o‘tadi. Barcha finalchilar sertifikat oladi.</p></div></div></section>
+
+<style>.req{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,88px);margin-top:44px}.req ul{list-style:none;padding:0;margin:18px 0 0}.req li{border-top:1px solid #ffffff2e;padding:15px 0 15px 34px;position:relative}.req li::before{content:"";position:absolute;left:2px;top:21px;width:14px;height:14px;background:var(--gold);clip-path:polygon(0 0,45% 0,100% 50%,45% 100%,0 100%,55% 50%)}.req h3{font-size:26px}@media(max-width:800px){.req{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band dark" id="shart"><h2>Qatnashish shartlari</h2><div class="req">
+<div><h3>Jamoaga</h3><ul><li>O‘zbekiston fuqarosi yoki rezidentisiz, yoshingiz 18–35 oralig‘ida.</li><li>Jamoada 4 yoki 5 kishi bor. Bir kishi faqat bitta jamoada qatnashadi.</li><li>«Yangi O‘zbekiston» partiyasiga a’zolik majburiy, lekin baholashda ustunlik bermaydi.</li><li>Tashkiliy qo‘mita a’zolari, hakamlar, mentorlar va ularning yaqin qarindoshlari qatnasha olmaydi.</li></ul></div>
+<div><h3>Loyihaga</h3><ul><li>Sun’iy intellekt yoki ma’lumotlar tahliliga asoslanadi.</li><li>To‘liq xakatonning 48 soati ichida yaratiladi, tayyor loyiha qabul qilinmaydi.</li><li>Kod hakamlar uchun ochiq, o‘zgarishlar tarixi ko‘rinadi, ichida maxfiy ma’lumot yo‘q.</li><li>Berilgan ma’lumotlar faqat xakaton uchun ishlatiladi va boshqalarga uzatilmaydi.</li><li>Plagiat yoki xulq-atvor qoidasini buzish jamoani chetlatishga olib kelishi mumkin.</li></ul></div></div></section>
+
+<style>
+#ariza{background:#fff}
+.app{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);margin-top:40px;align-items:start}
+label,legend{font-weight:600;font-size:16px}fieldset{border:0;padding:0;margin:0 0 28px}.f{margin-bottom:24px}
+input:not([type=checkbox]),select,textarea{width:100%;font:16px/1.4 Onest,sans-serif;color:var(--navy);background:var(--cream);border:1.5px solid #b9ae9a;padding:12px 14px;min-height:48px;border-radius:0;margin-top:6px}textarea{min-height:92px;resize:vertical;display:block}
+input:focus,select:focus,textarea:focus{border-color:var(--navy);outline:3px solid var(--gold);outline-offset:0}
+.mem{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.2fr) auto;gap:10px;align-items:center;margin-top:8px}.mem input,.mem select{margin:0!important}
+.chk{display:flex;gap:10px;align-items:center;font-weight:500;min-height:44px;cursor:pointer}.chk input{width:22px;height:22px;accent-color:var(--navy);flex:none}
+.st{position:sticky;top:90px;background:var(--navy);color:#fff;padding:28px}.st ul{list-style:none;padding:0;margin:18px 0 22px}.st li{padding:10px 0 10px 34px;border-top:1px solid #ffffff2e;position:relative;color:#c3cbdb}.st li::before{content:"";position:absolute;left:3px;top:15px;width:14px;height:14px;border:2px solid #8593ad}.st li.ok{color:#fff}.st li.ok::before{background:var(--gold);border-color:var(--gold)}.st .btn{width:100%}.st .btn+.btn{margin-top:10px}.st output{display:block;margin-top:14px;font-size:15px;color:var(--gold);min-height:24px}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}.st{position:static}}
+@media(max-width:520px){.mem{grid-template-columns:minmax(0,1fr);padding-bottom:14px;border-bottom:1px solid var(--line)}}
+</style>
+<section class="band" id="ariza"><h2>Arizangizni hozirdan tayyorlang</h2>
+<p class="sub">Qabul 2027-yil oktabrda ochiladi, shuning uchun bu yerdan hech narsa yuborilmaydi. Yozganlaringiz faqat shu brauzerda saqlanadi: jamoa bilan to‘ldiring, matnni nusxalab, qabul ochilganda ishlating.</p>
+<form class="app" id="form"><div>
+<div class="f"><label for="team">Jamoa nomi</label><input id="team" maxlength="60" autocomplete="off"></div>
+<div class="f"><label for="track">Yo‘nalish</label><select id="track"><option value="">Tanlang</option><option value="0">Ta’lim</option><option value="1">Bandlik va tadbirkorlik</option><option value="2">Ekologiya</option><option value="3">Salomatlik va sport</option><option value="4">Jamiyat va huquq</option><option value="5">Erkin yo‘nalish</option></select></div>
+<fieldset><legend>Jamoa a’zolari</legend><div id="mems"></div></fieldset>
+<div class="f"><label for="prob">Qaysi muammoni hal qilasiz va u kimga tegishli?</label><textarea id="prob" maxlength="700" placeholder="Masalan: qishloqdagi abituriyentlar o‘zbek tilida sifatli mashq topa olmaydi"></textarea></div>
+<div class="f"><label for="idea">Sun’iy intellekt bu yerda nima qiladi?</label><textarea id="idea" maxlength="700" placeholder="Masalan: javobdagi xatoni topib, oddiy tilda tushuntiradi"></textarea></div>
+<label class="chk"><input type="checkbox" id="one"><span>Har birimiz faqat shu jamoada qatnashamiz va shartlarni o‘qidik</span></label>
+</div>
+<aside class="st"><h3>Tayyorlik</h3><ul id="list"></ul><button type="button" class="btn" id="copy">Ariza matnini nusxalash</button><button type="button" class="btn ghost" id="clear">Tozalash</button><output id="msg" aria-live="polite"></output></aside></form></section>
+
+<style>.faq{margin-top:36px;border-bottom:1px solid var(--line)}.faq details{border-top:1px solid var(--line)}.faq summary{cursor:pointer;list-style:none;padding:20px 44px 20px 0;font:600 20px/1.3 Geologica,sans-serif;position:relative}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"";position:absolute;right:8px;top:24px;width:15px;height:15px;background:var(--brown);clip-path:polygon(0 0,45% 0,100% 50%,45% 100%,0 100%,55% 50%);transition:transform .2s}.faq [open] summary::after{transform:rotate(90deg)}.faq p{padding:0 44px 24px 0;color:var(--slate)}
+.qa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:24px 64px}@media(max-width:860px){.qa{grid-template-columns:minmax(0,1fr)}}.qa .faq{margin:0}</style>
+<section class="band" id="savol"><div class="qa"><div><h2>Ko‘p so‘raladigan savollar</h2><p class="sub">Javoblar xakaton Nizomiga asoslangan.</p></div><div class="faq">
+<details open><summary>Finalga chiqqan jamoa kela olmasa nima bo‘ladi?</summary><p>Jamoa belgilangan muddatda ishtirokini tasdiqlamasa, uning o‘rni zaxira ro‘yxatidagi keyingi jamoaga beriladi.</p></details>
+<details><summary>Mukofot qachon to‘lanadi?</summary><p>G‘oliblar taqdirlashdan keyin 5 ish kuni ichida hujjatlarini topshiradi. Hujjatlar qabul qilingach, pul 15 ish kuni ichida to‘lanadi.</p></details>
+<details><summary>Bitta jamoa ham sovrinli o‘rin, ham yo‘nalish g‘olibi bo‘la oladimi?</summary><p>1–3-o‘rinni olgan jamoa yo‘nalishida ham birinchi bo‘lsa, yo‘nalish bo‘yicha rag‘bat keyingi jamoaga beriladi.</p></details>
+<details><summary>Natijaga e’tiroz bildirsa bo‘ladimi?</summary><p>Texnik yoki hisoblash xatosi bo‘lsa, natija e’lon qilingandan keyin 24 soat ichida yozma murojaat qilish mumkin. Komissiya uni 3 ish kunida ko‘rib chiqadi. Baholashning mazmuni qayta ko‘rilmaydi.</p></details>
+<details><summary>Tashkilotchilar loyihamdan foydalana oladimi?</summary><p>Ha, faqat notijorat maqsadlarda. Ishtirokchi bunga rozilik beradi, loyihaga bo‘lgan huquq esa jamoada qoladi.</p></details>
+<details><summary>Kompaniyamiz hamkor yoki homiy bo‘la oladimi?</summary><p>Ha. Tashkiliy qo‘mita ochiq e’lon beradi va arizalarni tekshiradi. Hamkorlar maydoncha, mentor yoki texnologiya bilan, homiylar esa mablag‘ bilan qatnashadi. Homiy vakillari hakam bo‘la olmaydi va natijaga ta’sir qilmaydi.</p></details></div></div></section>
+</main>
+
+<style>
+footer{color:#fff;background:linear-gradient(#0B1732 0,#0b1732b3 45%,#071026f2),url(img/tun.jpg) 50% 62%/cover;padding:clamp(56px,8vw,110px) max(16px,calc((100% - 1240px)/2),4vw) 32px}
+footer h2{max-width:14em}footer .cta{margin:28px 0 clamp(80px,14vw,190px)}footer .ft{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:center}footer p{font-size:15px;color:#d5dbe8}footer details{margin-top:28px;font-size:14px;color:#d5dbe8}footer summary{cursor:pointer;padding:12px 0}footer li{margin:4px 0;overflow-wrap:anywhere}
+</style>
+<footer><h2>G‘oyangiz bormi? Jamoa yig‘ishdan boshlang</h2><div class="cta"><a class="btn" href="#ariza">Arizani tayyorlash</a><a class="btn ghost" href="#shart">Shartlarni o‘qish</a></div>
+<div class="ft"><a class="logo" href="#bosh"><img src="img/logo.png" alt=""><span>Yangi O‘zbekiston<br>partiyasi</span></a><p>Rasmiy aloqa manzillari va ro‘yxatdan o‘tish havolasi qabul e’loni bilan birga shu yerda chiqadi.</p></div>
+<details><summary>Rasmlar mualliflari</summary><p>Jamoa va kubok tasvirlari xakaton taqdimotidan olingan. Qolganlari Wikimedia Commons’dan, o‘lchamga moslab qirqilgan:</p><ul data-raw id="cred"></ul></details></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+const FIN=[[25,'Texnik ijro va AI yechimi sifati','Model tanlovi, ma’lumotlar bilan ishlash, kod va arxitektura.'],[20,'Yangilik va original g‘oya','Yechim mavjud o‘xshashlaridan nimasi bilan farq qiladi.'],[20,'Prototipning ishlashi','Taqdimot paytida dastur haqiqatan ishlab turadi.'],[15,'Muammoning dolzarbligi va ta’siri','Muammo qanchalik muhim va kimga foyda keladi.'],[10,'Rivojlanish istiqboli','Biznes-model va kengayish imkoniyati.'],[10,'Taqdimot sifati','Aniqlik, tuzilish va savollarga javob.']];
+const SEL=[[40,'G‘oyaning dolzarbligi'],[35,'Texnik tayyorgarlik'],[25,'Jamoa kompetensiyalari']];
+const rows=(a,m)=>a.map(([n,t,d])=>`<div class="row"><span class="fig">${n}</span><b>${t}</b><i style="width:${n/m*100}%"></i>${d?`<p>${d}</p>`:''}</div>`).join('');
+$('fin').innerHTML=rows(FIN,25);$('sel').innerHTML=rows(SEL,40);
+const ROLES=['Dasturchi','AI va ma’lumotlar','Dizayner','Biznes yoki soha bilimdoni'];
+$('mems').innerHTML=[1,2,3,4,5].map(i=>`<div class="mem"><input id="m${i}" aria-label="${i}-a’zo ismi" placeholder="${i}-a’zo ismi${i==5?' (ixtiyoriy)':''}" maxlength="60" autocomplete="off"><select id="r${i}" aria-label="${i}-a’zo vazifasi"><option value="">Vazifasi</option>${ROLES.map((r,k)=>`<option value="${k}">${r}</option>`).join('')}</select><label class="chk"><input type="checkbox" id="y${i}"><span>18–35 yosh</span></label></div>`).join('');
+$('cred').innerHTML=[['Ulugh beg Madrasah.jpg','Nassima Chahboun','BY-SA 4.0'],['Chorsu Bazaar, Tashkent, Uzbekistan - 2019-06-01 10.jpg','Alexey Komarov','BY-SA 4.0'],['Чарвак и горы Охотничий и Большой Чимган.jpg','Мустафин М.','BY-SA 4.0'],['Uzbekistan-Italy match in honour of 110th anniversary of uzbek football. Pakhtakor Stadium, Tashkent, 18th May, 2022.jpg','NOC of Uzbekistan','BY 4.0'],["166 Oliy Majlis Senati, Senat de l'Assemblea Suprema, Mustaqillik Maydoni (Taixkent).jpg",'Enric','BY 4.0'],['Kosmonavtlar Station of Tashkent Metro 6.jpg','Adam Harangozó','BY-SA 4.0'],['Aerial view of Tashkent, 2026-05-06.jpg','Bestalex','CC0'],['Tashkent City at Night.jpg','Drksll','BY-SA 4.0']].map(([f,a,l])=>`<li><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f.replaceAll(' ','_'))}">${f.replace(/\.jpg$/,'')}</a>, ${a}, <a href="https://creativecommons.org/${l=='CC0'?'publicdomain/zero/1.0':'licenses/'+l.toLowerCase().replace(' ','/')}/">${l=='CC0'?l:'CC '+l}</a></li>`).join('');
+
+// Alifbo: o‘ g‘ sh ch -> ö ğ ş ç
+const M={'o‘':'ö','O‘':'Ö','g‘':'ğ','G‘':'Ğ','sh':'ş','Sh':'Ş','SH':'Ş','ch':'ç','Ch':'Ç','CH':'Ç'};
+const conv=s=>s.replace(/[OoGg]‘|sh|Sh|SH|ch|Ch|CH/g,x=>M[x]);
+let neu=false;const orig=new Map(),ATT=['placeholder','aria-label','alt','title'];
+const tr=s=>neu?conv(s):s;
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,n=>n.parentElement.closest('script,style,[data-raw],#msg,#list')?2:1);
+while(w.nextNode())if(/[‘]|[sc]h/i.test(w.currentNode.data))orig.set(w.currentNode,w.currentNode.data);
+const at=[];for(const e of document.querySelectorAll('body *'))for(const a of ATT)if(e.hasAttribute(a)&&!e.closest('[data-raw]'))at.push([e,a,e.getAttribute(a)]);
+const save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}},load=k=>{try{return localStorage.getItem(k)}catch{return null}};
+function script(n){neu=n;for(const[k,v]of orig)k.data=tr(v);for(const[e,a,v]of at)e.setAttribute(a,tr(v));$('a-old').setAttribute('aria-pressed',!n);$('a-new').setAttribute('aria-pressed',n);save('ya-alifbo',n?1:0);check()}
+$('a-old').onclick=()=>script(false);$('a-new').onclick=()=>script(true);
+
+// Ariza qoralamasi
+const F=[...$('form').querySelectorAll('input,select,textarea')],val=e=>e.type=='checkbox'?e.checked:e.value;
+const mem=()=>[1,2,3,4,5].filter(i=>$('m'+i).value.trim());
+function check(){const m=mem(),L=[['Jamoa nomi yozilgan',$('team').value.trim()],['Yo‘nalish tanlangan',$('track').value],[`A’zolar soni 4 yoki 5 (hozir ${m.length})`,m.length>3],['Hamma a’zo 18–35 yoshda',m.length&&m.every(i=>$('y'+i).checked)],['Kamida ikki xil vazifa bor',new Set(m.map(i=>$('r'+i).value).filter(Boolean)).size>1],['Muammo tushuntirilgan',$('prob').value.trim().length>=40],['AI yechimi tushuntirilgan',$('idea').value.trim().length>=40],['Shartlar tasdiqlangan',$('one').checked]];
+$('list').innerHTML=L.map(([t,o])=>`<li class="${o?'ok':''}">${tr(t)}<span style="position:absolute;clip-path:inset(50%)">${o?', tayyor':', hali yo‘q'}</span></li>`).join('');return L.filter(x=>!x[1]).length}
+$('form').addEventListener('input',()=>{$('msg').textContent='';check();save('ya-ariza',JSON.stringify(Object.fromEntries(F.map(e=>[e.id,val(e)]))))});
+$('form').addEventListener('submit',e=>e.preventDefault());
+$('copy').onclick=async()=>{const left=check(),sel=e=>e.value?e.selectedOptions[0].text:'—';
+const t=[tr('«Yangi avlod» xakatoni: ariza qoralamasi'),'',tr('Jamoa: ')+($('team').value.trim()||'—'),tr('Yo‘nalish: ')+sel($('track')),'',tr('A’zolar:'),...mem().map((i,k)=>`${k+1}. ${$('m'+i).value.trim()}, ${sel($('r'+i))}`),'',tr('Muammo:'),$('prob').value.trim()||'—','',tr('AI yechimi:'),$('idea').value.trim()||'—'].join('\n');
+try{await navigator.clipboard.writeText(t);$('msg').textContent=tr(left?`Nusxalandi. Yana ${left} ta band to‘ldirilmagan.`:'Nusxalandi. Ariza matni tayyor.')}catch{$('msg').textContent=tr('Brauzer nusxalashga ruxsat bermadi. Matnni maydonlardan qo‘lda oling.')}};
+let arm=0;$('clear').onclick=()=>{if(Date.now()-arm>5000){arm=Date.now();$('msg').textContent=tr('Hamma yozuv o‘chadi. Tasdiqlash uchun yana bir marta bosing.');return}arm=0;$('form').reset();try{localStorage.removeItem('ya-ariza')}catch{}check();$('msg').textContent=tr('Tozalandi.')};
+try{const d=JSON.parse(load('ya-ariza')||'{}');for(const e of F)if(e.id in d)e.type=='checkbox'?e.checked=d[e.id]:e.value=d[e.id]}catch{}
+script(load('ya-alifbo')==='1');
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+$('nav').onclick=()=>{$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded',false)};
+}</script></body></html>
