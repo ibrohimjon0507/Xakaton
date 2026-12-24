@@ -12,15 +12,11 @@ python3 -m http.server 8000
 
 ## Tuzilishi
 
-- `index.html`: sahifa, uslublar va skript
-- `img/`: rasmlar
-- `fonts/`: Geologica va Onest shriftlari (SIL Open Font License 1.1)
-
-## Rasmlar
-
-Jamoa, kubok va logotip xakaton taqdimotidan olingan. Qolgan suratlar Wikimedia Commons’dan. Mualliflar va litsenziyalar sahifa pastidagi «Rasmlar mualliflari» bo‘limida ko‘rsatilgan, uni o‘chirmang.
+- `index.html`: sahifa va uslublar
+- `img/`: jamoa, kubok va logotip xakaton taqdimotidan; oltita yo‘nalish rasmi taqdimot belgilari asosida chizilgan
+- `fonts/`: Inter shrifti (SIL Open Font License 1.1)
 
 ## Hali kiritilmagan
 
-- Ro‘yxatdan o‘tish havolasi va aloqa manzillari
+- Ro‘yxatdan o‘tish havolasi va ijtimoiy tarmoq havolalari
 - Tasdiqlangan aniq sanalar
